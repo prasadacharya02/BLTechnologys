@@ -1,0 +1,117 @@
+/* BL Technologys design tokens and base styles.
+   Palette: dark green #0B3D2E, primary green #15803D, light green #DCFCE7,
+   white #FFFFFF, dark text #172033, light background #F5F7F6. */
+
+:root {
+  --bl-dark-green: #0b3d2e;
+  --bl-primary: #15803d;
+  --bl-primary-hover: #116b33;
+  --bl-light-green: #dcfce7;
+  --bl-white: #ffffff;
+  --bl-text: #172033;
+  --bl-text-muted: #4b5563;
+  --bl-bg: #f5f7f6;
+  --bl-border: #e1e8e4;
+  --bl-gradient: linear-gradient(135deg, #0b3d2e 0%, #15803d 100%);
+  --bl-hero-overlay: linear-gradient(100deg, rgba(11, 61, 46, 0.97) 0%, rgba(11, 61, 46, 0.84) 45%, rgba(11, 61, 46, 0.5) 100%);
+  --bl-shadow-sm: 0 1px 2px rgba(11, 61, 46, 0.06), 0 6px 18px rgba(11, 61, 46, 0.06);
+  --bl-shadow-md: 0 14px 34px rgba(11, 61, 46, 0.12);
+  --bl-radius: 16px;
+  --bl-font: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+
+  /* Bootstrap variables, set to the green palette so no default blue appears. */
+  --bs-primary: #15803d;
+  --bs-primary-rgb: 21, 128, 61;
+  --bs-link-color: #15803d;
+  --bs-link-color-rgb: 21, 128, 61;
+  --bs-link-hover-color: #116b33;
+  --bs-link-hover-color-rgb: 17, 107, 51;
+  --bs-focus-ring-color: rgba(21, 128, 61, 0.25);
+  --bs-body-font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: auto;
+  scroll-padding-top: 96px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--bl-font);
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--bl-text);
+  background-color: var(--bl-white);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--bl-text);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+p {
+  margin-top: 0;
+  text-wrap: pretty;
+}
+
+a {
+  color: var(--bl-primary);
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: var(--bl-primary-hover);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+:focus-visible {
+  outline: 3px solid var(--bl-primary);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* Text selection in the brand green instead of the browser's default blue. */
+::selection {
+  background: var(--bl-primary);
+  color: var(--bl-white);
+}
+
+/* Chrome paints autofilled fields light blue. Keep them white, matching the form fields. */
+input:-webkit-autofill,
+textarea:-webkit-autofill,
+select:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0 1000px var(--bl-white) inset;
+  -webkit-text-fill-color: var(--bl-text);
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

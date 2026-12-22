@@ -1,0 +1,36 @@
+{
+  "name": "bltech-next-app",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "dev": "node scripts/use-cloudflare-dns.cjs dev --port 3001",
+    "build": "next build",
+    "start": "node scripts/start-next.js",
+    "test": "jest --runInBand",
+    "test:watch": "jest --watch",
+    "admin:hash-password": "node scripts/hash-admin-password.js",
+    "admin:create": "node scripts/create-admin.js",
+    "atlas:verify": "node scripts/verify-atlas.js",
+    "atlas:smoke": "node scripts/smoke-contact-atlas.js"
+  },
+  "dependencies": {
+    "bcryptjs": "3.0.3",
+    "bootstrap": "5.3.8",
+    "lucide-react": "1.54.0",
+    "mongodb": "7.8.0",
+    "next": "16.4.5",
+    "nodemailer": "^10.6.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "0.0.1"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "7.0.1",
+    "@testing-library/react": "16.3.3",
+    "jest": "^30.2.0",
+    "jest-environment-jsdom": "^30.2.0"
+  }
+}
